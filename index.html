@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al-Khayamiya: Thread by Thread</title>
+<meta name="description" content="Al-Khayamiya is Egypt's hand-stitched appliqué art. Explore the craft and design your own panel.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#51161a;--alt:#3d1013;--deep:#23090b;--gold:#d3a453;--cream:#f1e6d2;--muted:#d9c5ac}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--cream);font:17px/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12}
+h1{font-size:clamp(46px,8vw,88px)}
+h2{font-size:clamp(30px,5vw,48px);margin-bottom:14px}
+h3{font-size:23px;color:var(--gold);margin-bottom:6px}
+p{color:var(--muted);margin-bottom:14px;max-width:62ch}
+header{position:sticky;top:0;z-index:2;background:var(--deep);border-bottom:2px solid var(--gold)}
+nav{max-width:1100px;margin:auto;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+nav a{color:var(--cream);text-decoration:none;font-weight:600;padding:10px 9px;display:inline-block}
+nav a:hover{color:var(--gold)}
+.band{height:18px;background:var(--deep) repeating-conic-gradient(from 45deg,var(--gold) 0 25%,#2f4a3e 0 50%) 0 0/18px 18px}
+section{padding:70px 20px}
+.alt{background:var(--alt)}
+.in{max-width:1100px;margin:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:44px;align-items:center}
+.ar{display:block;font-family:Amiri,serif;font-size:36px;color:var(--gold)}
+.tag{font-family:"Playfair Display",serif;font-style:italic;font-size:27px;color:var(--gold);margin:8px 0 12px}
+.btn{display:inline-block;margin:8px 8px 0 0;padding:12px 22px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 16px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}
+.fill{background:var(--gold);color:var(--deep)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.arch{width:100%;max-width:440px;margin:auto;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:26px}
+.card{background:var(--deep);border:1px solid #d3a45366;outline:1px dashed #d3a45366;outline-offset:-7px;padding:26px}
+.card p{margin:0}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0 14px}
+.track .card{flex:0 0 min(320px,85%);scroll-snap-align:start}
+canvas{display:block;width:100%;max-width:460px;aspect-ratio:1;margin:auto;border:6px double var(--gold);background:var(--deep);cursor:pointer;touch-action:manipulation}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.sw button{width:44px;height:44px;border:3px solid transparent;cursor:pointer}
+.sw button[aria-pressed=true]{border-color:#fff}
+#status{min-height:1.6em;margin-top:10px;color:var(--gold)}
+footer{background:var(--deep);padding:30px 20px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><nav><a href="#home">Al-Khayamiya</a><div><a href="#about">About</a><a href="#story">Story</a><a href="#make">Make</a><a href="#join">Join</a></div></nav></header>
+<main>
+<section id="home"><div class="in two">
+<div>
+<span class="ar" lang="ar">الخيامية</span>
+<h1>Thread by Thread</h1>
+<p class="tag">Egypt's heritage, made by hand.</p>
+<p>Al-Khayamiya turns small pieces of coloured cloth into large, bright panels of stars, flowers and geometry.</p>
+<a class="btn fill" href="#story">Follow the story</a><a class="btn" href="#make">Design a panel</a>
+</div>
+<svg class="arch" viewBox="0 0 400 500" role="img" aria-label="A stitched medallion inside a golden arch">
+<path d="M20 490V210C20 100 120 60 200 10C280 60 380 100 380 210V490Z" fill="#23090b" stroke="#d3a453" stroke-width="6"/>
+<path d="M40 470V215C40 120 130 82 200 36C270 82 360 120 360 215V470Z" fill="#2f4a3e" stroke="#f1e6d2" stroke-width="2" stroke-dasharray="7 6"/>
+<g id="medal" transform="translate(200 270)"></g>
+</svg>
+</div></section>
+<div class="band"></div>
+<section id="about" class="alt"><div class="in">
+<h2>About the craft</h2>
+<p>The name comes from <em>khayma</em>, the Arabic word for tent. Decorated panels have framed weddings, mourning gatherings, festivals and Ramadan nights. Cairo's Street of the Tentmakers, near Bab Zuweila, is still known for this work.</p>
+<div class="grid">
+<div class="card"><h3>Draw</h3><p>The design is drawn and transferred onto the base cloth.</p></div>
+<div class="card"><h3>Cut</h3><p>Coloured fabric is cut into the shapes the design needs.</p></div>
+<div class="card"><h3>Fold</h3><p>Raw edges are turned under with the tip of the needle.</p></div>
+<div class="card"><h3>Stitch</h3><p>Each piece is sewn down by hand with small, close stitches.</p></div>
+</div>
+</div></section>
+<section id="story"><div class="in">
+<h2>Five chapters</h2>
+<button class="btn" id="prev" aria-label="Previous chapter">←</button><button class="btn" id="next" aria-label="Next chapter">→</button>
+<div class="track" id="track">
+<div class="card"><h3>1. The tent</h3><p>A plain tent becomes a place of celebration when its walls are filled with colour.</p></div>
+<div class="card"><h3>2. The hands</h3><p>The maker guides cloth and needle together, one small section at a time.</p></div>
+<div class="card"><h3>3. The pattern</h3><p>Repeated shapes and mirrored halves give each panel its balance.</p></div>
+<div class="card"><h3>4. The challenge</h3><p>Printed copies are cheaper and faster, which makes handmade work easy to overlook.</p></div>
+<div class="card"><h3>5. The future</h3><p>The patterns can move into bags, jackets, cushions and wall art.</p></div>
+</div>
+</div></section>
+<section id="make" class="alt"><div class="in two">
+<div>
+<h2>Design a panel</h2>
+<p>Choose a colour and tap a square. Your choice repeats in all four corners.</p>
+<div class="sw" id="colors"></div>
+<button class="btn fill" id="save">Download picture</button><button class="btn" id="clear">Start again</button>
+</div>
+<canvas id="board" width="640" height="640" aria-label="Pattern maker. Tap a square to colour it."></canvas>
+</div></section>
+<div class="band"></div>
+<section id="join"><div class="in">
+<h2>Keep it alive</h2>
+<div class="grid">
+<div class="card"><h3>Visit</h3><p>See the artisans at work in Historic Cairo.</p></div>
+<div class="card"><h3>Buy handmade</h3><p>Ask who made the piece before you buy it.</p></div>
+<div class="card"><h3>Share</h3><p>Tell a friend what you learned.</p></div>
+</div>
+<button class="btn fill" id="share">Share this page</button>
+<p id="status" role="status"></p>
+</div></section>
+</main>
+<footer>Al-Khayamiya: thread by thread.</footer>
+<script>
+const medal=document.getElementById("medal");
+function ring(points,outer,inner,fill){
+const p=document.createElementNS("http://www.w3.org/2000/svg","polygon");
+p.setAttribute("points",Array.from({length:points*2},(_,i)=>{const r=i%2?inner:outer,a=i*Math.PI/points;return r*Math.cos(a)+","+r*Math.sin(a);}).join(" "));
+p.setAttribute("fill",fill);p.setAttribute("stroke","#23090b");p.setAttribute("stroke-width","3");
+medal.appendChild(p);
+}
+ring(24,150,134,"#d3a453");ring(16,128,100,"#9d3f37");ring(12,100,70,"#f1e6d2");ring(8,76,44,"#31446e");ring(8,46,22,"#d3a453");ring(4,22,10,"#9d3f37");
+const palette=["#d3a453","#f1e6d2","#a8463b","#35604c","#3d558a"],names=["Gold","Cream","Red","Green","Blue"];
+const board=document.getElementById("board"),ctx=board.getContext("2d"),size=8,cell=640/size;
+let cells=[],current=0;
+function reset(){cells=Array(size*size).fill(null);}
+function draw(){
+ctx.fillStyle="#23090b";ctx.fillRect(0,0,640,640);
+cells.forEach((v,i)=>{
+const x=i%size*cell,y=Math.floor(i/size)*cell;
+ctx.strokeStyle="#6d3a32";ctx.lineWidth=1;ctx.setLineDash([]);ctx.strokeRect(x,y,cell,cell);
+if(v===null)return;
+ctx.beginPath();
+for(let n=0;n<16;n++){const r=cell*(n%2?.3:.47),a=n*Math.PI/8;ctx.lineTo(x+cell/2+r*Math.cos(a),y+cell/2+r*Math.sin(a));}
+ctx.closePath();ctx.fillStyle=palette[v];ctx.fill();
+ctx.beginPath();ctx.arc(x+cell/2,y+cell/2,cell*.18,0,7);ctx.strokeStyle="#23090b";ctx.lineWidth=3;ctx.setLineDash([6,5]);ctx.stroke();
+});
+}
+function paint(row,col,value){for(const r of [row,size-1-row])for(const c of [col,size-1-col])cells[r*size+c]=value;}
+function sample(){reset();[[0,0,0],[1,1,3],[2,2,2],[2,3,0],[3,2,0],[3,3,1]].forEach(a=>paint(...a));}
+board.addEventListener("click",e=>{
+const b=board.getBoundingClientRect(),at=v=>Math.min(size-1,Math.max(0,Math.floor(v*size)));
+const col=at((e.clientX-b.left-board.clientLeft)/board.clientWidth),row=at((e.clientY-b.top-board.clientTop)/board.clientHeight);
+paint(row,col,cells[row*size+col]===current?null:current);draw();
+});
+const box=document.getElementById("colors");
+palette.forEach((color,i)=>{
+const b=document.createElement("button");
+b.style.background=color;b.setAttribute("aria-label",names[i]);b.setAttribute("aria-pressed",i===0);
+b.onclick=()=>{current=i;[...box.children].forEach((x,j)=>x.setAttribute("aria-pressed",i===j));};
+box.appendChild(b);
+});
+document.getElementById("clear").onclick=()=>{reset();draw();};
+document.getElementById("save").onclick=()=>{const a=document.createElement("a");a.download="my-panel.png";a.href=board.toDataURL();a.click();};
+const track=document.getElementById("track");
+document.getElementById("prev").onclick=()=>track.scrollBy({left:-338,behavior:"smooth"});
+document.getElementById("next").onclick=()=>track.scrollBy({left:338,behavior:"smooth"});
+document.getElementById("share").onclick=async()=>{
+const status=document.getElementById("status");
+try{
+if(navigator.share)await navigator.share({title:document.title,url:location.href});
+else{await navigator.clipboard.writeText(location.href);status.textContent="Link copied.";}
+}catch(e){if(e.name!=="AbortError")status.textContent="Copy the link from the address bar.";}
+};
+sample();draw();
+</script>
+</body>
+</html>
